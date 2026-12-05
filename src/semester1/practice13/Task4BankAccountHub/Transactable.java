@@ -1,4 +1,4 @@
-package semester1.practice12.Task4BankAccountHub;
+package semester1.practice13.Task4BankAccountHub;
 
 public interface Transactable {
     boolean deposit(double amount);

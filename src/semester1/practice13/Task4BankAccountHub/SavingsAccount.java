@@ -1,4 +1,4 @@
-package semester1.practice12.Task4BankAccountHub;
+package semester1.practice13.Task4BankAccountHub;
 
 public class SavingsAccount extends Account {
     private static final double MIN_BALANCE = 1000.0;
