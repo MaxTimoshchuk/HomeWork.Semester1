@@ -1,15 +1,7 @@
 package semester1.practice10.Task2SmartPaymentAndAuditGateway;
 
-import semester1.practice10.AbstractPaymentTransaction;
-import semester1.practice10.BlockchainVerifiable;
-import semester1.practice10.CashbackCapable;
-import semester1.practice10.CryptoUsdtPayment;
-import semester1.practice10.PremiumCardPayment;
-import semester1.practice10.Refundable;
-import semester1.practice10.TaxTreasuryPayment;
-
 public class Main {
-    public static void main(String[] args) {
+     static void main(String[] args) {
         AbstractPaymentTransaction[] ledger = new AbstractPaymentTransaction[] {
                 new semester1.practice10.PremiumCardPayment("TX-101", 20000.0, "**** 8888", 0.03),
                 new semester1.practice10.CryptoUsdtPayment("TX-102", 8500.0, "0x9f8a3c2b1e4d", 18),

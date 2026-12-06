@@ -1,12 +1,10 @@
 package semester1.practice10.Task2SmartPaymentAndAuditGateway;
 
-import semester1.practice10.AbstractPaymentTransaction;
-import semester1.practice10.BlockchainVerifiable;
-import semester1.practice10.CashbackCapable;
-
-class CryptoUsdtPayment extends AbstractPaymentTransaction implements semester1.practice10.CashbackCapable, semester1.practice10.BlockchainVerifiable {
+class CryptoUsdtPayment extends AbstractPaymentTransaction
+        implements CashbackCapable, BlockchainVerifiable {
     private final String txHash;
     private final int confirmations;
+
     public CryptoUsdtPayment(String txId, double baseAmountUah, String txHash, int confirmations) {
         super(txId, baseAmountUah);
         this.txHash = txHash;

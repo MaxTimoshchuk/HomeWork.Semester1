@@ -1,7 +1,7 @@
 package semester1.practice06;
 
 public class Task1FractionMain {
-    public static void main(String[] args){
+     static void main(String[] args){
         System.out.println("=== КАЛЬКУЛЯТОР ЗВИЧАЙНИХ ДРОБІВ ===");
 
         Task1Fraction fraction1 = new Task1Fraction(8, 12);

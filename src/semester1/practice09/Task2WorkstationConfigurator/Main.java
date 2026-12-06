@@ -1,7 +1,7 @@
 package semester1.practice09.Task2WorkstationConfigurator;
 
 public class Main {
-    public static void main(String[] args) {
+     static void main(String[] args) {
         Motherboard board = new Motherboard("ASUS ROG B650", "AM5", 4);
         PowerSupplyUnit psu = new PowerSupplyUnit("Seasonics 750W Gold", 750, 0.90);
         WorkstationPC pc = new WorkstationPC("DeepLearning-Rig", board, psu);
